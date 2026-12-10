@@ -3,7 +3,7 @@
  "package": "rbloom",
  "version": "1.0.0",
  "title": "مكتبة rbloom للغة APL",
- "description": "مكتبة rbloom للغة APL. كلمات عربية للغة APL تلف حزمة rbloom.",
+ "description": "مرشّح بلوم سريع بواجهة مجموعات بأسماء عربية: الإضافة والاتحاد.",
  "entry": "rbloom_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
